@@ -1,3 +1,14 @@
+# Content
+
+* Clinical Trials Industry
+**  Recruitment & Retention challenges
+**  Patients Perspectives
+* Situation Analysis
+* User- Case (illustration)
+* Feedback & sign-off on proposal
+
+
+
 1. The development of innovative new medicines are expensive and high risk for sponsors & patients.
 
 2. Patient & People issues are underestimated and not well described in the clinical trials paradigm.
