@@ -12,7 +12,3 @@
 `Patient Engagement Specialist in the medicines life cycle, Global Marketer & Pharmacist.`
 ***
 
-# Patients Recruitment & Retention RR in Clinical Trials
-
-# Clinical Trials
-![Clinical Trials](https://www.ildcollaborative.org/sites/default/files/styles/header_image/public/images/header-images/clinicaltrialphases_slide.jpg?itok=GAL_kxvx)
